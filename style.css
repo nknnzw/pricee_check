@@ -135,3 +135,5 @@ input{cursor:text}
 #chk:active{box-shadow:0 1px 0 #d9c25f}
 #res.stale::before{content:"Data berubah. Klik Cek harga untuk menghitung ulang.";display:block;font-weight:600;font-size:.85rem;color:var(--mute);margin-bottom:10px}
 #res.stale>*{opacity:.5}
+.rm{position:static}
+.hint{margin-top:8px}
