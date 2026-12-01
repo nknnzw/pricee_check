@@ -35,11 +35,11 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
 .it{padding:18px;display:flex;flex-direction:column;gap:10px}
 .it.win{box-shadow:0 8px 0 #5fb067}
 .it.win .rb,.tag .rb{display:block}
-.top{display:flex;gap:8px;align-items:center;padding-right:40px}
+.top{display:flex;gap:8px;align-items:center;padding-right:46px}
 label{font-size:.82rem;font-weight:700;color:var(--mute);display:block;margin-bottom:3px}
 input,select{font:inherit;font-weight:500;width:100%;padding:8px 12px;border-radius:14px;border:2px solid var(--ink);background:var(--field);color:var(--ink);min-width:0}
-.nm{font-weight:700;border-radius:999px;padding:3px 16px;background:var(--card);flex:1}
-.rm{flex:none;width:36px;height:36px;border-radius:50%;border:2px solid var(--ink);background:var(--card);color:var(--ink);font-size:1.2rem;cursor:pointer;position:absolute;right:62px;top:16px}
+.nm{font-weight:700;border-radius:999px;padding:3px 16px;background:var(--card);flex:1;min-width:0;height:38px}
+.rm{flex:none;width:38px;height:38px;border-radius:50%;border:2px solid var(--ink);background:var(--card);color:var(--ink);font-size:1.2rem;line-height:1;cursor:pointer;padding:0;display:grid;place-items:center}
 .row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .row3{display:grid;grid-template-columns:.8fr 1.2fr 1fr;gap:8px;align-items:end}
 .pre{position:relative}
@@ -135,5 +135,4 @@ input{cursor:text}
 #chk:active{box-shadow:0 1px 0 #d9c25f}
 #res.stale::before{content:"Data berubah. Klik Cek harga untuk menghitung ulang.";display:block;font-weight:600;font-size:.85rem;color:var(--mute);margin-bottom:10px}
 #res.stale>*{opacity:.5}
-.rm{position:static}
-.hint{margin-top:8px}
+.hint{grid-column:1/-1;text-align:center;font-size:.85rem;margin-top:-4px}
