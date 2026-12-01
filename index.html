@@ -1,37 +1,106 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Mana yang Lebih Murah?</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Pixelify+Sans:wght@500;600;700&display=swap">
-<link rel="stylesheet" href="style.css?v=5">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Mana yang Lebih Murah?</title>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Pixelify+Sans:wght@500;600;700&display=swap" />
+    <link rel="stylesheet" href="style.css?v=5" />
 </head>
+
 <body class="intro">
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="cl" viewBox="0 0 24 24"><g class="cl"><path d="M12 12C12 12 6 9 6 5.5C6 3.5 7.5 2.5 9 2.5C10.5 2.5 12 4 12 5.5C12 4 13.5 2.5 15 2.5C16.5 2.5 18 3.5 18 5.5C18 9 12 12 12 12Z"/><path d="M12 12C12 12 6 9 6 5.5C6 3.5 7.5 2.5 9 2.5C10.5 2.5 12 4 12 5.5C12 4 13.5 2.5 15 2.5C16.5 2.5 18 3.5 18 5.5C18 9 12 12 12 12Z" transform="rotate(90 12 12)"/><path d="M12 12C12 12 6 9 6 5.5C6 3.5 7.5 2.5 9 2.5C10.5 2.5 12 4 12 5.5C12 4 13.5 2.5 15 2.5C16.5 2.5 18 3.5 18 5.5C18 9 12 12 12 12Z" transform="rotate(180 12 12)"/><path d="M12 12C12 12 6 9 6 5.5C6 3.5 7.5 2.5 9 2.5C10.5 2.5 12 4 12 5.5C12 4 13.5 2.5 15 2.5C16.5 2.5 18 3.5 18 5.5C18 9 12 12 12 12Z" transform="rotate(270 12 12)"/></g></symbol></svg>
-<div class="stage"><i class="fl f1"></i><i class="fl f2"></i><i class="fl f3"></i><i class="fd d1"></i><i class="fd d2"></i><i class="sp s2"></i><i class="sp s4"></i>
-<main>
-<section class="np"><div><div class="k">cek harga per satuan</div><h1>mana yang lebih murah??</h1>
-<p class="sub">Bandingkan harga yang bikin bingung: beda ukuran, beda kemasan, ada diskon atau beli 2 gratis 1. Hasilnya dihitung per satuan yang sama.</p>
-<div class="pg"><i id="pg"></i></div><div class="k">kategori: <b id="pgl"></b></div>
-<div class="ctl"><button id="pv" aria-label="Kategori sebelumnya"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 6v12L3 12zM21 6v12l-8-6z"/></svg></button><button id="pl" class="play" aria-label="Muat contoh" title="Muat contoh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button><button id="nx" aria-label="Kategori berikutnya"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 6v12l8-6zM3 6v12l8-6z"/></svg></button></div></div>
-<div class="th" role="img" aria-label="Ilustrasi semanggi"></div>
-<div class="k hint">(klik tombol play untuk melihat contoh)</div></section>
-<div class="cats" id="cats" role="group" aria-label="Jenis barang"></div>
-<div id="items"></div>
-<div class="acts">
-<button class="btn" id="chk">cek harga</button>
-<button class="btn" id="add">+ tambah pilihan</button>
-<button class="btn" id="clr">kosongkan semua</button>
-</div>
-<div id="res" aria-live="polite"></div>
-<p class="note">Kalau satu harga mencakup beberapa kemasan (misalnya isi 6 botol), isi kolom jumlah dengan 6 dan ukuran per botol. Semua hitungan berjalan di perangkatmu, tidak ada data yang dikirim.</p>
-<div class="ft"><div class="soc"><span class="fx">yuk mutual</span>
-<a class="sc" href="https://discord.com/users/931374160234569780" target="_blank" rel="noopener" title="Discord: nikennazwa" aria-label="Discord: nikennazwa"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M6 6c2-1.3 3.4-1.6 3.4-1.6l.5 1c1.4-.2 2.8-.2 4.2 0l.5-1S16 4.7 18 6c1.8 2.6 2.4 6.2 2 9.3-1.3 1-2.8 1.5-2.8 1.5l-1-1.6c.5-.2.9-.5.9-.5l-.4-.3c-2.7 1.2-5.5 1.2-8.2 0l-.4.3s.4.3.9.5l-1 1.6S5.3 16.3 4 15.3c-.4-3.1.2-6.7 2-9.3zM8 11.4a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0-2.8 0zM13.2 11.4a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0-2.8 0z"/></svg></a>
-<a class="sc" href="https://www.facebook.com/nikenimup" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5H16l.5-3h-3V8.7c0-.9.3-1.5 1.6-1.5h1.5V4.5c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.2H8v3h2.5V21z"/></svg></a>
-<a class="sc" href="https://www.instagram.com/nknnzw" target="_blank" rel="noopener" aria-label="Instagram: nknnzw"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></a></div>
-<span class="fx">price check by niken</span></div>
-<i class="hm"></i></main></div>
-<script src="script.js?v=5"></script>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+        <symbol id="cl" viewBox="0 0 24 24">
+            <g class="cl">
+                <path
+                    d="M12 12C12 12 6 9 6 5.5C6 3.5 7.5 2.5 9 2.5C10.5 2.5 12 4 12 5.5C12 4 13.5 2.5 15 2.5C16.5 2.5 18 3.5 18 5.5C18 9 12 12 12 12Z" />
+                <path
+                    d="M12 12C12 12 6 9 6 5.5C6 3.5 7.5 2.5 9 2.5C10.5 2.5 12 4 12 5.5C12 4 13.5 2.5 15 2.5C16.5 2.5 18 3.5 18 5.5C18 9 12 12 12 12Z"
+                    transform="rotate(90 12 12)" />
+                <path
+                    d="M12 12C12 12 6 9 6 5.5C6 3.5 7.5 2.5 9 2.5C10.5 2.5 12 4 12 5.5C12 4 13.5 2.5 15 2.5C16.5 2.5 18 3.5 18 5.5C18 9 12 12 12 12Z"
+                    transform="rotate(180 12 12)" />
+                <path
+                    d="M12 12C12 12 6 9 6 5.5C6 3.5 7.5 2.5 9 2.5C10.5 2.5 12 4 12 5.5C12 4 13.5 2.5 15 2.5C16.5 2.5 18 3.5 18 5.5C18 9 12 12 12 12Z"
+                    transform="rotate(270 12 12)" />
+            </g>
+        </symbol>
+    </svg>
+    <div class="stage">
+        <i class="fl f1"></i><i class="fl f2"></i><i class="fl f3"></i><i class="fd d1"></i><i class="fd d2"></i><i
+            class="sp s2"></i><i class="sp s4"></i>
+        <main>
+            <section class="np">
+                <div>
+                    <div class="k">cek harga per satuan</div>
+                    <h1>mana yang lebih murah??</h1>
+                    <p class="sub">
+                        Bandingkan harga yang bikin bingung: beda ukuran, beda kemasan,
+                        ada diskon atau beli 2 gratis 1. Hasilnya dihitung per satuan yang
+                        sama.
+                    </p>
+                    <div class="pg"><i id="pg"></i></div>
+                    <div class="k">kategori: <b id="pgl"></b></div>
+                    <div class="ctl">
+                        <button id="pv" aria-label="Kategori sebelumnya">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M11 6v12L3 12zM21 6v12l-8-6z" />
+                            </svg></button><button id="pl" class="play" aria-label="Muat contoh" title="Muat contoh">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M8 5v14l11-7z" />
+                            </svg></button><button id="nx" aria-label="Kategori berikutnya">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M13 6v12l8-6zM3 6v12l8-6z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="th" role="img" aria-label="Ilustrasi semanggi"></div>
+                <div class="k hint">(klik tombol play untuk melihat contoh)</div>
+            </section>
+            <div class="cats" id="cats" role="group" aria-label="Jenis barang"></div>
+            <div id="items"></div>
+            <div class="acts">
+                <button class="btn" id="chk">cek harga</button>
+                <button class="btn" id="add">+ tambah pilihan</button>
+                <button class="btn" id="clr">kosongkan semua</button>
+            </div>
+            <div id="res" aria-live="polite"></div>
+            <p class="note">
+                Kalau satu harga mencakup beberapa kemasan (misalnya isi 6 botol), isi
+                kolom jumlah dengan 6 dan ukuran per botol. Semua hitungan berjalan di
+                perangkatmu, tidak ada data yang dikirim.
+            </p>
+            <div class="ft">
+                <div class="soc">
+                    <span class="fx">yuk mutual</span>
+                    <a class="sc" href="https://discord.com/users/931374160234569780" target="_blank" rel="noopener"
+                        title="Discord: nikennazwa" aria-label="Discord: nikennazwa"><svg viewBox="0 0 24 24"
+                            fill="currentColor" aria-hidden="true">
+                            <path fill-rule="evenodd"
+                                d="M6 6c2-1.3 3.4-1.6 3.4-1.6l.5 1c1.4-.2 2.8-.2 4.2 0l.5-1S16 4.7 18 6c1.8 2.6 2.4 6.2 2 9.3-1.3 1-2.8 1.5-2.8 1.5l-1-1.6c.5-.2.9-.5.9-.5l-.4-.3c-2.7 1.2-5.5 1.2-8.2 0l-.4.3s.4.3.9.5l-1 1.6S5.3 16.3 4 15.3c-.4-3.1.2-6.7 2-9.3zM8 11.4a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0-2.8 0zM13.2 11.4a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0-2.8 0z" />
+                        </svg></a>
+                    <a class="sc" href="https://www.facebook.com/nikenimup" target="_blank" rel="noopener"
+                        aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path
+                                d="M13.5 21v-7.5H16l.5-3h-3V8.7c0-.9.3-1.5 1.6-1.5h1.5V4.5c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.2H8v3h2.5V21z" />
+                        </svg></a>
+                    <a class="sc" href="https://www.instagram.com/nknnzw" target="_blank" rel="noopener"
+                        aria-label="Instagram: nknnzw"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" aria-hidden="true">
+                            <rect x="3.5" y="3.5" width="17" height="17" rx="5" />
+                            <circle cx="12" cy="12" r="4" />
+                            <circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none" />
+                        </svg></a>
+                </div>
+                <span class="fx">price check by niken</span>
+            </div>
+            <i class="hm"></i>
+        </main>
+    </div>
+    <script src="script.js?v=5"></script>
 </body>
+
 </html>
