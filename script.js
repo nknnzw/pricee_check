@@ -30,7 +30,7 @@ function drawItems(){var c=CATS[cat],h="";
 items.forEach(function(it,i){
 var u="";for(var k in c.units)u+='<option'+(k===it.unit?" selected":"")+">"+k+"</option>";
 var pr=[["none","Tanpa promo"],["pct","Diskon %"],["off","Potongan Rp"],["bg","Beli X gratis Y"]].map(function(o){return'<option value="'+o[0]+'"'+(o[0]===it.promo?" selected":"")+">"+o[1]+"</option>"}).join("");
-h+='<div class="it" id="it'+i+'">'+CV+'<div class="top"><i class="tn"></i><input class="nm" data-i="'+i+'" data-k="name" value="'+it.name.replace(/"/g,"&quot;")+'" aria-label="Nama pilihan">'+'<button class="rm" data-r="'+i+'" aria-label="'+(items.length>2?"Hapus pilihan":"Kosongkan pilihan")+'" title="'+(items.length>2?"Hapus pilihan":"Kosongkan pilihan")+'">×</button>'+'</div>'
+h+='<div class="it" id="it'+i+'">'+CV+'<div class="top"><i class="tn"></i><input class="nm" data-i="'+i+'" data-k="name" value="'+it.name.replace(/"/g,"&quot;")+'" aria-label="Nama pilihan">'+(items.length>2?'<button class="rm" data-r="'+i+'" aria-label="Hapus pilihan" title="Hapus pilihan">×</button>':"")+'</div>'
 +'<div><label>Harga yang dibayar</label><div class="pre"><span>Rp</span><input data-i="'+i+'" data-k="price" inputmode="numeric" value="'+it.price+'" placeholder="0"></div></div>'
 +'<div class="row3"><div><label>Jumlah</label><input data-i="'+i+'" data-k="packs" inputmode="decimal" value="'+it.packs+'"></div><div><label>Ukuran per kemasan</label><input data-i="'+i+'" data-k="size" inputmode="decimal" value="'+it.size+'" placeholder="0"></div><div><label>Satuan</label><select data-i="'+i+'" data-k="unit">'+u+'</select></div></div>'
 +'<div><label>Promo</label><select data-i="'+i+'" data-k="promo">'+pr+'</select></div>'+promoFields(it,i)+'</div>'});
@@ -60,7 +60,7 @@ document.getElementById("cats").addEventListener("click",function(e){var k=e.tar
 document.getElementById("items").addEventListener("input",function(e){var t=e.target,i=t.getAttribute("data-i");if(i===null)return;var k=t.getAttribute("data-k");
 items[i][k]=k==="price"?t.value.replace(/\D/g,""):t.value;
 if(k==="promo"){drawItems()}stale()});
-document.getElementById("items").addEventListener("click",function(e){var r=e.target.getAttribute("data-r");if(r===null)return;if(items.length>2)items.splice(+r,1);else items[+r]=blank(+r);drawItems();stale()});
+document.getElementById("items").addEventListener("click",function(e){var r=e.target.getAttribute("data-r");if(r===null)return;if(items.length<=2)return;items.splice(+r,1);drawItems();stale()});
 document.getElementById("add").addEventListener("click",function(){if(items.length>=8)return;items.push(blank(items.length));drawItems();stale()});
 document.getElementById("clr").addEventListener("click",function(){items=[blank(0),blank(1)];drawItems();showEmpty()});
 function go(d){var ks=Object.keys(CATS);cat=ks[(ks.indexOf(cat)+d+ks.length)%ks.length];items.forEach(function(it){it.unit=CATS[cat].def});drawCats();drawItems();stale()}
